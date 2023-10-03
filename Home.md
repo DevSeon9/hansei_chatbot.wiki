@@ -9,7 +9,7 @@
 * 이현준 
 
 ## 개발목적
-* 
+* [개발기획](https://github.com/DevSeon9/hansei_chatbot.wiki.git)
 
 ## 개발과정
 * 
