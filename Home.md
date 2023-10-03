@@ -1,1 +1,17 @@
-Welcome to the hansei_chatbot wiki!
+#한세대학교 오픈소스기반 소프트웨어 개발 캡스톤디자인
+#3조 / Team Debugging
+
+## 개발팀원
+* 서준성 devseon9@gmail.com
+* 김송현 
+* 김태영 
+* 이실환 
+* 이현준 
+
+## 개발목적
+* 
+
+## 개발과정
+* 
+
+## 
