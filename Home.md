@@ -1,8 +1,8 @@
 # 한세대학교 오픈소스기반 소프트웨어 개발 캡스톤디자인
 
-# 3조 / Team Debugging
 
 ## 개발팀원
+> 3조 / Team Debugging
 * 서준성 devseon9@gmail.com
 * 김송현 
 * 김태영 
