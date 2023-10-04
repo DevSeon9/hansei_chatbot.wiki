@@ -8,9 +8,9 @@
 * 이현준 
 
 ### 개발목적
-* [개발기획](https://github.com/DevSeon9/hansei_chatbot/wiki/%EA%B0%9C%EB%B0%9C%EA%B8%B0%ED%9A%8D)
+* GPT API를 활용한 한세대학교 챗봇개발
 
 ### 개발과정
-* 
+* [개발기획](https://github.com/DevSeon9/hansei_chatbot/wiki/%EA%B0%9C%EB%B0%9C%EA%B8%B0%ED%9A%8D)
 
 ### 
