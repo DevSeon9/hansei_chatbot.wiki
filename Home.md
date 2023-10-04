@@ -3,7 +3,7 @@
 > 3조 / Team Debugging
 * 서준성 devseon9@gmail.com
 * 김송현 
-* 김태영 
+* 김태영 369.kim.t.y@gmail.com
 * 이실환 
 * 이현준 
 
