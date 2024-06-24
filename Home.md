@@ -5,7 +5,7 @@
 * 김송현 
 * 김태영 369.kim.t.y@gmail.com
 * 이실환 
-* 이현준 
+* 이현준 guswns0414@naver.com
 
 > 개발스택
 
